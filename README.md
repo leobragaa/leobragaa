@@ -122,6 +122,6 @@ I am looking for new challenges and opportunities in the following areas:
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
 />
 <br/>
-
+<br/>
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=leobragaa&layout=donut-vertical)](https://github.com/stats-organization/github-stats-extended)
