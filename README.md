@@ -12,8 +12,25 @@ Estou em busca de novos desafios, no setor:
 - Desenvolvimento de Sistemas;
 - Analise de Sistemas.
 
+---
 
-### Linguagens e Tecnologias
+# Hello, Welcome to my GitHub!
+
+**`Software Engineering Student`**
+
+## Let me introduce myself and share a little about my projects and interests.
+
+My name is Leonardo Martins Braga. I graduated from high school in 2022 at SESI School in Dourados. 
+I am from Dourados, Mato Grosso do Sul, Brazil.
+I am currently completing my degree in Software Engineering at UNIGRAN Dourados.
+
+I am looking for new challenges and opportunities in the following areas:
+- Software Development;
+- Systems Analysis.
+
+---
+
+### 💻 Tecnologias e Ferramentas | Technologies and Tools
 
 <img 
     align="left" 
