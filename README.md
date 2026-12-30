@@ -124,3 +124,4 @@ I am looking for new challenges and opportunities in the following areas:
 <br/>
 
 
+[https://github-stats-extended.vercel.app](https://github-stats-extended.vercel.app)
