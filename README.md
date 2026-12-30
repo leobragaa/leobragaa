@@ -124,6 +124,7 @@ I am looking for new challenges and opportunities in the following areas:
 <br/>
 
 ---
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=leobragaa&show_icons=true&locale=en&layout=compact" alt="leobragaa" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=leobragaa&" alt="leobragaa" /></p>
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=leobragaa&layout=donut-vertical)](https://github.com/stats-organization/github-stats-extended)
