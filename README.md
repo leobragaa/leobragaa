@@ -124,4 +124,4 @@ I am looking for new challenges and opportunities in the following areas:
 <br/>
 
 
-[https://github-stats-extended.vercel.app](https://github-stats-extended.vercel.app)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=leobragaa&layout=donut-vertical)](https://github.com/stats-organization/github-stats-extended)
