@@ -2,7 +2,7 @@
 
 **`Graduando em Engenheiro de Software`**
 
-##Venho apresentar um pouco sobre mim, meus projetos e meus interesses.
+## Venho apresentar um pouco sobre mim, meus projetos e meus interesses.
 
 Meu nome é Leonardo Martins Braga, finalizei meu ensino médio no ano de 2022 na escola Sesi de Dourados
 e sou natural de Mato Grosso do Sul, Dourados. Atualmente finalizando a faculdade de Engenharia de Software
